@@ -1,0 +1,52 @@
+{
+  "s1_happy_path": {
+    "cell_number": "09120000001",
+    "http_status": 200,
+    "response_file": "s1_happy_path.json"
+  },
+  "s2_bnpl_blocked": {
+    "cell_number": "09120000002",
+    "http_status": 200,
+    "response_file": "s2_bnpl_blocked.json"
+  },
+  "s3_zero_credit": {
+    "cell_number": "09120000003",
+    "http_status": 200,
+    "response_file": "s3_zero_credit.json"
+  },
+  "s4_inactive_option": {
+    "cell_number": "09120000004",
+    "http_status": 200,
+    "response_file": "s4_inactive_option.json"
+  },
+  "s5_multiple_defaults": {
+    "cell_number": "09120000005",
+    "http_status": 200,
+    "response_file": "s5_multiple_defaults.json"
+  },
+  "s6_missing_type": {
+    "cell_number": "09120000006",
+    "http_status": 200,
+    "response_file": "s6_missing_type.json"
+  },
+  "s6_missing_title": {
+    "cell_number": "09120000007",
+    "http_status": 200,
+    "response_file": "s6_missing_title.json"
+  },
+  "s7_wrong_types": {
+    "cell_number": "09120000008",
+    "http_status": 200,
+    "response_file": "s7_wrong_types.json"
+  },
+  "s8_http_500": {
+    "cell_number": "09120000009",
+    "http_status": 500,
+    "response_file": "s8_http_500.json"
+  },
+  "s8_body_status_failed": {
+    "cell_number": "09120000010",
+    "http_status": 200,
+    "response_file": "s8_body_status_failed.json"
+  }
+}
