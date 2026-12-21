@@ -39,3 +39,7 @@ def api_request(base_url):
 @pytest.fixture
 def payment_api(api_request):
     return PaymentApi(api_request)
+
+
+def pytest_html_report_title(report):
+    report.title = "Checkout payment methods API tests"
