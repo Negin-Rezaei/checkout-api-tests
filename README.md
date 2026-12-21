@@ -43,6 +43,12 @@ python -m mock_server.server --port 9000
 Then call it from a browser or Postman, for example
 `http://localhost:8080/payment/?CellNumber=09120000001`.
 
+### Continuous integration
+
+`.github/workflows/ci.yml` runs on GitHub Actions on every push, and can also be started by hand
+from the **Actions** tab. It installs the dependencies on a clean Ubuntu machine, runs the tests,
+and publishes the HTML report as the `test-report` artifact of the run, even when a test fails.
+
 ## Chosen approach: (A) a local mock server
 
 The task allows (A) a small mock server or (B) sample JSON files. This project uses **(A)**, because:
