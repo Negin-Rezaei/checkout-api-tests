@@ -22,7 +22,7 @@ def base_url():
     else:
         server = create_server(port=0)  # Port 0 lets the system pick any free port
         threading.Thread(target=server.serve_forever, daemon=True).start()
-        yield f"http://localhost:{server.server_port}"
+        yield f"http://127.0.0.1:{server.server_port}"  # The same address the server listens on
         server.shutdown()
         server.server_close()
 
